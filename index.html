@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Catty Cat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<audio id="bgMusic" loop>
+    <source src="Sounds/bgMusic.mp3" type="audio/mpeg">
+</audio>
+
+<div class="aurora"></div>
+<body>
+  <div class="aurora"></div>
+  <button id="themeBtn" onclick="toggleTheme()">🌙 Dark Mode</button>
+
+<div class="cloud cloud1 parallax"></div>
+<div class="cloud cloud2 parallax"></div>
+<div class="cloud cloud3 parallax"></div>
+<div class="moon parallax"></div>
+<div class="moon-cat parallax">
+    🐈
+</div>
+
+<div class="stars"></div>
+<button onclick="toggleMusic()">🔊 Music</button>
+<div id="home">
+    <h1>🐱 Welcome to Catty Cat 🐱</h1>
+
+    <p>Are you ready to hear a cat's story?</p>
+
+    <button onclick="startStory()">Start</button>
+</div>
+<div id="language" style="display:none;">
+    <h2>🌐 Choose Language</h2>
+
+    <button onclick="english()">🇬🇧 English</button>
+
+    <button onclick="hindi()">🇮🇳 हिन्दी</button>
+</div>
+<div id="question" style="display:none;">
+    <h2>The cat sees two paths...</h2>
+    <button onclick="forest()">🌲 Forest</button>
+    <button onclick="village()">🏠 Village</button>
+</div>
+
+<div id="result" class="card" style="display:none;">
+    <div id="story">
+      <img src="images/luna.png" width="200">
+    </div>
+<button id="nextBtn" onclick="showCatQuestion()" style="display:none;">
+    Next ➜
+</button>
+</div>
+<div id="catQuestion" style="display:none;">
+
+<h1>😺 Are you a Cat Person?</h1>
+
+<button onclick="yesCat()">❤️ Yes</button>
+
+<button onclick="noCat()">😾 No</button>
+
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+<script src="script.js"></script>
+<div class="big-star star1"></div>
+<div class="big-star star2"></div>
+<div class="big-star star3"></div>
+<div class="big-star star4"></div>
+<div class="big-star star5"></div>
+<div class="lantern">
+    <div class="light"></div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,834 @@
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:linear-gradient(135deg,#fffdfd,#ffe4ef,#ffd1e8);
+    background-size:300% 300%;
+    animation:bgMove 10s ease infinite;
+    color:#222;
+    transition:0.6s;
+}
+body.dark {
+    background: linear-gradient(135deg, #0f172a, #111827, #1e293b);
+    background-size: 300% 300%;
+    animation: bgMove 10s ease infinite;
+    color: white;
+}
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+@keyframes bgMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+.card{
+    background:white;
+    border:2px solid #ff8ec7;
+    border-radius:25px;
+    padding:25px;
+    box-shadow:0 0 25px rgba(255,120,190,.25);
+    transition:.5s;
+}
+body.dark .card{
+    background:#111827;
+    color:white;
+    border:2px solid #8b5cf6;
+    box-shadow:0 0 25px rgba(139,92,246,.45);
+}
+body.dark #home,
+body.dark #question,
+body.dark #result {
+    background: #15152a;
+    color: white;
+    border: 2px solid #8b5cf6;
+    box-shadow: 0 0 30px rgba(139,92,246,.35);
+}
+body.dark h1,
+body.dark h2,
+body.dark p {
+    color: white;
+}
+body.dark img {
+    box-shadow: 0 0 20px rgba(139,92,246,.5);
+}
+#home,#question,#result{
+    background:white;
+    width:90%;
+    max-width:500px;
+    padding:25px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 0 20px rgba(0,0,0,0.2);
+}
+
+h1{
+    color:#ff4d88;
+}
+
+button{
+    padding:12px 25px;
+    margin:10px;
+    font-size:18px;
+    border:none;
+    border-radius:10px;
+    background:#ff4d88;
+    color:white;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#ff1a66;
+}
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card {
+    animation: fadeIn 0.8s ease;
+}
+button{
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.1);
+}
+
+button:active{
+    transform:scale(0.95);
+}
+h1{
+    animation:rainbow 4s infinite;
+}
+
+@keyframes rainbow{
+    0%{color:#ff4d88;}
+    25%{color:#ff9900;}
+    50%{color:#00cc66;}
+    75%{color:#3399ff;}
+    100%{color:#ff4d88;}
+}
+.card{
+    animation:float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-10px);}
+    100%{transform:translateY(0);}
+}
+#story{
+    animation:fade 1s;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+    }
+
+    to{
+        opacity:1;
+    }
+}
+img{
+    width:250px;
+    border-radius:15px;
+    margin:15px 0;
+    box-shadow:0 0 15px rgba(0,0,0,0.3);
+}
+.card{
+    animation: fade 0.8s;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+button {
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+.progress {
+    width: 100%;
+    background: #ddd;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.progress-bar {
+    height: 15px;
+    background: #4CAF50;
+    border-radius: 10px;
+}
+button{
+    box-shadow:0 0 15px #ff69b4;
+}
+.heart {
+    position: fixed;
+    color: red;
+    font-size: 25px;
+    animation: floatUp 3s linear forwards;
+    pointer-events: none;
+    z-index: 9999;
+}
+
+@keyframes floatUp {
+    0% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+    100% {
+        opacity: 0;
+        transform: translateY(-300px) scale(2);
+    }
+}
+.fade {
+    animation: fadeIn 0.6s;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+button {
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+}
+
+.dark button{
+    background:#333;
+    color:white;
+}
+
+#themeBtn{
+    position:fixed;
+    top:15px;
+    right:15px;
+    padding:10px;
+    border-radius:10px;
+}
+.stars{
+    position: fixed;
+    inset: 0;
+    background-image:
+        radial-gradient(2px 2px at 20% 30%, white, transparent),
+        radial-gradient(1.5px 1.5px at 70% 20%, white, transparent),
+        radial-gradient(2px 2px at 50% 80%, white, transparent),
+        radial-gradient(1px 1px at 90% 60%, white, transparent);
+    animation: twinkle 3s infinite alternate;
+    pointer-events: none;
+}
+
+@keyframes twinkle{
+    from{opacity:.3;}
+    to{opacity:1;}
+}
+.paw{
+    position:fixed;
+    font-size:24px;
+    opacity:0.25;
+    pointer-events:none;
+    animation:floatPaw 8s linear infinite;
+}
+
+@keyframes floatPaw{
+    0%{
+        transform:translateY(100vh) rotate(0deg);
+        opacity:0;
+    }
+    15%{
+        opacity:.3;
+    }
+    100%{
+        transform:translateY(-120px) rotate(360deg);
+        opacity:0;
+    }
+}
+.moon{
+    position: fixed;
+    top: 40px;
+    left: 40px;
+    width: 80px;
+    height: 80px;
+    background: #fff8cc;
+    border-radius: 50%;
+    box-shadow:
+        0 0 20px #fff8cc,
+        0 0 40px #fff8cc,
+        0 0 60px #fff8cc;
+    animation: moonGlow 3s ease-in-out infinite alternate;
+    filter: drop-shadow(0 0 30px rgba(255,255,220,.5));
+    pointer-events: none;
+    z-index: 6;
+}
+
+@keyframes moonGlow{
+    from{
+        transform: scale(1);
+        box-shadow: 0 0 20px #fff8cc,
+                    0 0 40px #fff8cc,
+                    0 0 60px #fff8cc;
+    }
+    to{
+        transform: scale(1.05);
+        box-shadow: 0 0 30px #fff8cc,
+                    0 0 60px #fff8cc,
+                    0 0 90px #fff8cc;
+    }
+}
+.cloud{
+    position: fixed;
+    width: 180px;
+    height: 60px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 50px;
+    filter: blur(2px);
+    pointer-events: none;
+    z-index: 6;
+}
+
+.cloud::before,
+.cloud::after{
+    content: "";
+    position: absolute;
+    background: rgba(255,255,255,0.08);
+    border-radius: 50%;
+}
+
+.cloud::before{
+    width: 70px;
+    height: 70px;
+    top: -30px;
+    left: 20px;
+}
+
+.cloud::after{
+    width: 90px;
+    height: 90px;
+    top: -45px;
+    right: 20px;
+}
+
+.cloud1{
+    top: 12%;
+    animation: cloudMove 45s linear infinite;
+}
+
+.cloud2{
+    top: 40%;
+    animation: cloudMove 60s linear infinite;
+}
+
+.cloud3{
+    top: 70%;
+    animation: cloudMove 55s linear infinite;
+}
+
+@keyframes cloudMove{
+    from{
+        left: -220px;
+    }
+    to{
+        left: 110%;
+    }
+}
+/* Shooting Star Container */
+
+/* Aurora Glow */
+
+.aurora{
+    position: fixed;
+    top: -15%;
+    left: -25%;
+    width: 150%;
+    height: 50%;
+    pointer-events: none;
+    z-index: -2;
+
+    background:
+    radial-gradient(circle at 20% 50%, rgba(180,80,255,0.18), transparent 45%),
+    radial-gradient(circle at 50% 30%, rgba(0,255,200,0.12), transparent 40%),
+    radial-gradient(circle at 80% 60%, rgba(100,180,255,0.15), transparent 45%);
+
+    filter: blur(45px);
+
+    animation: auroraMove 18s ease-in-out infinite alternate;
+}
+
+@keyframes auroraMove{
+
+    0%{
+        transform: translateX(-5%) translateY(0) rotate(-2deg);
+    }
+
+    50%{
+        transform: translateX(5%) translateY(10px) rotate(2deg);
+    }
+
+    100%{
+        transform: translateX(-3%) translateY(-10px) rotate(-1deg);
+    }
+
+}
+.card{
+    position: relative;
+    z-index: 5;
+}
+.firefly{
+    position: fixed;
+    width: 5px;
+    height: 5px;
+    background: #ffd54f;
+    border-radius: 50%;
+    box-shadow: 0 0 10px #ffd54f,
+                0 0 20px #ffd54f;
+    pointer-events: none;
+    z-index: 0;
+
+    animation: fireflyFloat linear forwards;
+}
+
+@keyframes fireflyFloat{
+
+    0%{
+        opacity:0;
+        transform:translate(0,0) scale(0.5);
+    }
+
+    20%{
+        opacity:1;
+    }
+
+    80%{
+        opacity:1;
+    }
+
+    100%{
+        opacity:0;
+        transform:translate(
+            calc(var(--x) * 1px),
+            calc(var(--y) * 1px)
+        ) scale(1.2);
+    }
+
+}
+.star{
+    position:fixed;
+    width:2px;
+    height:2px;
+    background:white;
+    border-radius:50%;
+    box-shadow:0 0 8px white;
+
+    animation:twinkle linear infinite;
+}
+
+@keyframes twinkle{
+
+    0%,100%{
+        opacity:.2;
+        transform:scale(.7);
+    }
+
+    50%{
+        opacity:1;
+        transform:scale(1.4);
+    }
+
+}
+.twinkle-star{
+    position: fixed;
+    width: 2px;
+    height: 2px;
+    background: white;
+    border-radius: 50%;
+    box-shadow: 0 0 10px white;
+    animation: twinkle 2s infinite alternate;
+    pointer-events: none;
+    z-index: -2;
+}
+
+@keyframes twinkle{
+    from{
+        opacity: 0.2;
+        transform: scale(0.8);
+    }
+    to{
+        opacity: 1;
+        transform: scale(1.6);
+    }
+}
+.star {
+    position: fixed;
+    width: 2px;
+    height: 2px;
+    background: white;
+    border-radius: 50%;
+    box-shadow: 0 0 8px white;
+    animation: twinkle 2s infinite ease-in-out;
+    pointer-events: none;
+    z-index: -2;
+}
+
+@keyframes twinkle {
+    0%,100%{
+        opacity:0.2;
+        transform:scale(0.8);
+    }
+
+    50%{
+        opacity:1;
+        transform:scale(1.8);
+    }
+}
+.aurora{
+    position:fixed;
+    top:-20%;
+    left:-20%;
+    width:140%;
+    height:140%;
+    pointer-events:none;
+    z-index:-5;
+
+    background:
+        radial-gradient(circle at 20% 30%, rgba(160,80,255,.18), transparent 40%),
+        radial-gradient(circle at 70% 20%, rgba(0,255,255,.12), transparent 45%),
+        radial-gradient(circle at 50% 70%, rgba(255,0,180,.12), transparent 45%);
+
+    filter: blur(70px);
+
+    animation: auroraMove 18s ease-in-out infinite alternate;
+}
+
+@keyframes auroraMove{
+
+    0%{
+        transform:translate(-3%,-2%) rotate(0deg) scale(1);
+    }
+
+    50%{
+        transform:translate(3%,2%) rotate(3deg) scale(1.08);
+    }
+
+    100%{
+        transform:translate(-2%,4%) rotate(-2deg) scale(1);
+    }
+
+}
+.moon-cat{
+    position:fixed;
+    top:82px;
+    left:48px;
+
+    font-size:42px;
+
+    transform:rotate(-10deg);
+
+    filter:
+        brightness(0)
+        drop-shadow(0 0 8px rgba(255,255,255,.15));
+
+    animation:
+        catFloat 4s ease-in-out infinite,
+        tailMove 1.5s ease-in-out infinite;
+}
+
+@keyframes catFloat{
+
+    0%,100%{
+        transform:translateY(0) rotate(-10deg);
+    }
+
+    50%{
+        transform:translateY(-4px) rotate(-10deg);
+    }
+
+}
+
+@keyframes tailMove{
+
+    0%,100%{
+        filter:brightness(0);
+    }
+
+    50%{
+        filter:brightness(0) drop-shadow(0 0 6px rgba(255,255,255,.25));
+    }
+
+}
+.firefly{
+    position:fixed;
+    width:6px;
+    height:6px;
+    border-radius:50%;
+    background:#ffd84d;
+
+    box-shadow:
+        0 0 8px #ffd84d,
+        0 0 18px #ffd84d;
+
+    pointer-events:none;
+    z-index:1;
+
+    animation: fireflyFloat linear forwards;
+}
+
+@keyframes fireflyFloat{
+
+    from{
+        transform:translateY(0);
+        opacity:0;
+    }
+
+    20%{
+        opacity:1;
+    }
+
+    80%{
+        opacity:1;
+    }
+
+    to{
+        transform:translateY(-180px)
+                  translateX(40px);
+        opacity:0;
+    }
+
+}
+.cat-eyes{
+    position:fixed;
+    width:28px;
+    height:10px;
+    pointer-events:none;
+    z-index:1;
+}
+
+.eye{
+    width:6px;
+    height:6px;
+    background:#ffd84d;
+    border-radius:50%;
+    position:absolute;
+
+    box-shadow:
+        0 0 10px #ffd84d,
+        0 0 20px #ffd84d;
+}
+
+.eye.left{
+    left:0;
+}
+
+.eye.right{
+    right:0;
+}
+
+@keyframes blink{
+
+    0%,90%,100%{
+        transform:scaleY(1);
+    }
+
+    95%{
+        transform:scaleY(.1);
+    }
+
+}
+
+.cat-eyes .eye{
+    animation:blink 3s infinite;
+}
+body{
+    transition: background-position 0.15s linear;
+}
+
+.parallax{
+    transition: transform 0.2s ease-out;
+    will-change: transform;
+}
+.big-star{
+    position:fixed;
+    width:18px;
+    height:18px;
+    background:transparent;
+    z-index:1;
+    pointer-events:none;
+    animation:twinkle 3s infinite ease-in-out;
+}
+
+.big-star::before,
+.big-star::after{
+    content:"";
+    position:absolute;
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-50%);
+    background:#c896ff;
+    box-shadow:0 0 12px #c896ff;
+}
+
+.big-star::before{
+    width:2px;
+    height:18px;
+}
+
+.big-star::after{
+    width:18px;
+    height:2px;
+}
+
+.star1{
+    top:120px;
+    left:28%;
+    animation-delay:0s;
+}
+
+.star2{
+    top:230px;
+    left:75%;
+    animation-delay:1s;
+}
+
+.star3{
+    top:420px;
+    left:60%;
+    animation-delay:2s;
+}
+
+.star4{
+    top:620px;
+    left:18%;
+    animation-delay:1.5s;
+}
+
+.star5{
+    top:760px;
+    left:82%;
+    animation-delay:.5s;
+}
+
+@keyframes twinkle{
+    0%,100%{
+        opacity:.2;
+        transform:scale(.7);
+    }
+    50%{
+        opacity:1;
+        transform:scale(1.3);
+    }
+}
+.lantern{
+    position:fixed;
+    right:25px;
+    bottom:20px;
+
+    width:95px;
+    height:150px;
+
+    background:url("Image/lantern.png") center/contain no-repeat;
+
+    z-index:8;
+    pointer-events:none;
+}
+
+.lantern .light{
+    position:absolute;
+    left:50%;
+    top:42%;
+
+    width:28px;
+    height:28px;
+
+    transform:translate(-50%,-50%);
+    border-radius:50%;
+
+    background:#ffd95c;
+
+    box-shadow:
+    0 0 20px #ffd95c,
+    0 0 45px #ffd95c,
+    0 0 70px rgba(255,217,92,.8);
+
+    animation:lanternGlow 2s ease-in-out infinite alternate;
+}
+
+@keyframes lanternGlow{
+
+from{
+
+opacity:.8;
+transform:translate(-50%,-50%) scale(1);
+
+}
+
+to{
+
+opacity:1;
+transform:translate(-50%,-50%) scale(1.2);
+
+}
+
+}
+.shooting-star{
+    position:absolute;
+    width:170px;
+    height:2px;
+    background:linear-gradient(to right,white,rgba(255,255,255,.8),transparent);
+    border-radius:50px;
+    transform-origin:left center;
+    animation:shoot .9s linear forwards;
+    will-change:transform,opacity;
+}
+
+@keyframes shoot{
+    from{
+        opacity:1;
+        transform:translate3d(0,0,0) rotate(-35deg) scaleX(1);
+    }
+
+    to{
+        opacity:0;
+        transform:translate3d(700px,500px,0) rotate(-35deg) scaleX(.2);
+    }
+}
+
+.shooting-star::before{
+    content:"";
+    position:absolute;
+    right:0;
+    top:-3px;
+    width:8px;
+    height:8px;
+    background:white;
+    border-radius:50%;
+    box-shadow:0 0 15px white,0 0 30px white;
+}
